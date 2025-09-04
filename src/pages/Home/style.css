@@ -1,0 +1,87 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 6rem;
+}
+
+h1 {
+  color: #fff;
+  font-size: 2rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 2rem;
+  padding: 2rem;
+  margin: 0 2rem;
+  border-radius: 10px;
+  background-color: #2e2d4e;
+  margin-bottom: 1.5rem;
+
+  & button {
+    border-radius: 30px;
+    background-color: #8b8ae1;
+    height: 2.5rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    font-size: 1.3rem;
+
+    &:hover {
+      background-color: #6b6bd1;
+      transition: 0.5s ease-in-out;
+    }
+  }
+
+  & input {
+    border: 1px solid #48456c;
+    border-radius: 30px;
+    height: 2.5rem;
+    background-color: #363653;
+    color: #fff;
+    font-size: 1rem;
+    padding-left: 1rem;
+    outline: none;
+  }
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  background-color: #2e2d4e;
+  width: 300px;
+  margin: 1.5rem;
+  padding: 1rem;
+  border-radius: 10px;
+
+  & div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+    overflow: hidden;
+
+    & span {
+      color: #fff;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
+
+  & button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: #b90404;
+
+    &:hover {
+      color: #ff0000;
+      transition: 0.3s ease-in-out;
+    }
+  }
+}
